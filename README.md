@@ -13,7 +13,6 @@ Siden er ikke produktionsklar. De juridiske sider er udkast, som en jurist skal 
 | `index.html` | Forside med hero, indholdsoverblik og pris |
 | `produkt.html` | Hvad pakken indeholder, og hvad den koster |
 | `gratis-tjekliste.html` | Side hvor man henter den gratis mærkningstjekliste |
-| `om-mig.html` | Hvem der står bag, og hvad siden ikke er |
 | `kontakt.html` | Kontaktoplysninger |
 | `handelsbetingelser.html` | Handelsbetingelser, udkast |
 | `privatlivspolitik.html` | Privatlivspolitik, udkast |
