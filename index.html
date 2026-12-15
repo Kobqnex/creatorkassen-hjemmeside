@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creatorkassen | Skat, moms og reklame for creators</title>
+<meta name="description" content="Guide, regneark og skabeloner til creators, der får betaling eller gratis produkter. Reglerne i den rækkefølge, du skal bruge dem.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F5F0E6">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/sourcesans3-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="">
+<a class="skip" href="#indhold">Hop til indholdet</a>
+<div class="preview" role="note"><div class="wrap"><strong>Privat forhåndsvisning.</strong> <span>Ikke offentliggjort. Teksterne om vilkår og privatliv er udkast, som en jurist skal læse, før siden åbner.</span></div></div>
+<header class="hoved"><div class="wrap">
+<a class="logo" href="index.html" aria-label="Creatorkassen, forside"><svg viewBox="0 0 48 52" aria-hidden="true" focusable="false"><g transform="translate(2,2)"><path d="M0 0H44V48L38.5 43.5L33 48L27.5 43.5L22 48L16.5 43.5L11 48L5.5 43.5L0 48Z" fill="#1E6B4B"/><rect x="9" y="10" width="26" height="4" rx="2" fill="#F5F0E6"/><rect x="9" y="19" width="18" height="4" rx="2" fill="#F5F0E6"/><rect x="9" y="28" width="11" height="4" rx="2" fill="#E3A21A"/></g></svg><span>Creatorkassen</span></a>
+<nav class="nav" aria-label="Hovedmenu"><ul><li><a href="index.html" aria-current="page">Forside</a></li><li><a href="produkt.html">Produkt</a></li><li><a href="gratis-tjekliste.html">Gratis tjekliste</a></li><li><a href="om-mig.html">Om mig</a></li><li><a href="kontakt.html">Kontakt</a></li></ul></nav>
+</div></header>
+<main id="indhold">
+
+<section class="hero"><div class="wrap"><div class="gitter">
+<div>
+<p class="maerke">Til dig, der får betaling eller gratis ting for at lave indhold</p>
+<h1>Skat, moms og reklame for creators, i den rækkefølge du skal bruge dem.</h1>
+<p class="indled">En guide, et regneark og tre skabeloner. Du ser, hvad der skal på årsopgørelsen, og hvornår du nærmer dig momsgrænsen på 50.000 kr.</p><p>Du lærer også at markere reklame, så det er tydeligt nok.</p>
+<div class="knaprk"><a class="knap" href="gratis-tjekliste.html">Få den gratis tjekliste</a><a class="knap lys" href="produkt.html">Se hvad pakken indeholder</a></div>
+<p class="liden" style="margin-top:1rem">Generel vejledning, ikke individuel rådgivning. Ingen løfter om indtægt eller skat.</p>
+</div>
+<div class="kvit" id="moms-taeller">
+<h2>Prøv moms-tælleren</h2>
+<p class="liden">Hvor tæt er du på 50.000 kr. i år? Tallet regnes i din browser. Intet bliver sendt.</p>
+<label for="t-penge">Penge du har fået i år, uden moms (kr.)</label>
+<input class="felt" id="t-penge" inputmode="numeric" autocomplete="off" value="1500" aria-describedby="t-h1">
+<p class="hjaelp" id="t-h1">Fx honorar, betaling for samarbejde.</p>
+<label for="t-gaver">Værdi af produkter og gaver, du må beholde (kr.)</label>
+<input class="felt" id="t-gaver" inputmode="numeric" autocomplete="off" value="2400" aria-describedby="t-h2">
+<p class="hjaelp" id="t-h2">Butiksprisen på det, du har fået. Det er et eksempel, ikke dine tal.</p>
+<div class="maaler" aria-live="polite">
+<div class="skinne" aria-hidden="true"><div class="fyld" id="t-fyld"></div><span class="mrk" style="left:50%"></span><span class="mrk" style="left:80%"></span></div>
+<div class="skala" aria-hidden="true"><span style="left:0">0</span><span style="left:50%;transform:translateX(-50%)">25.000</span><span style="left:80%;transform:translateX(-50%)">40.000</span><span style="right:0">50.000 kr.</span></div>
+<p class="resultat" id="t-res">7,8 % af grænsen</p>
+<p class="status" id="t-status"></p>
+<p id="t-tekst" style="margin:0"></p>
+</div>
+<p class="note">Regnearket bruger både kalenderår og rullende 12 måneder og viser det højeste tal. Kilderne er uenige om perioden, derfor begge.</p><p class="note">Kilder: <a href="https://skat.dk/borger/skat-af-indtaegter-fra-sociale-medier-og-online-platforme/skat-for-content-creators">skat.dk, creator-guide, 19-08-2026</a> og <a href="https://info.skat.dk/data.aspx?oid=2068789">Juridisk Vejledning</a>.</p>
+</div>
+</div></div></section>
+
+<section class="sek moerk"><div class="wrap">
+<p class="maerke">Hvorfor det betyder noget</p>
+<h2>Skattestyrelsen har set på creators, og der var fejl.</h2>
+<div class="kolonner tre" style="margin-top:1.5rem">
+<div><span class="tal">1.500+</span><p>creators er kontrolleret i 2025 og 2026.</p></div>
+<div><span class="tal">95 %</span><p>af de kontrollerede havde fejl.</p></div>
+<div><span class="tal">30 mio. kr.</span><p>skal betales tilbage.</p></div>
+</div>
+<p class="kilde">Kilde: Skattestyrelsen, 27-11-2026 (læst som tekst, siden sktst.dk ikke blev åbnet i browser). Tallene gælder målrettede kontroller, ikke alle creators. Det siger ikke, at du har fejl.</p>
+</div></section>
+
+<section class="sek"><div class="wrap">
+<p class="maerke">Problemet</p>
+<h2>Gratis ting tæller som indkomst.</h2>
+<div class="kolonner to">
+<div>
+<p>Hvis du må beholde et produkt, du har fået af en virksomhed, skal værdien normalt med på din årsopgørelse. Det gælder også gaver, du ikke har bedt om.</p>
+<p>Hvilken rubrik, du bruger, afhænger af, om aftalen var aftalt på forhånd, og om du er hobby eller selvstændig. Det er der mange, der ikke ved.</p>
+</div>
+<div>
+<p>Reklame skal markeres, før du trykker udgiv. Et hashtag eller et tag er ikke nok alene. Bøderne i to afgjorte sager var 15.000 kr. og 30.000 kr.</p>
+<p>Alt det står på offentlige sider, men det er spredt ud over mange steder. Creatorkassen samler det i én rækkefølge.</p>
+</div>
+</div>
+<p class="kilde">Kilder: <a href="https://skat.dk/borger/skat-af-indtaegter-fra-sociale-medier-og-online-platforme/skat-for-content-creators">skat.dk, creator-guide, 19-08-2026</a>. <a href="https://forbrugerombudsmanden.dk/alle-emner/forbud-mod-skjult-reklame/sociale-medier">Forbrugerombudsmanden, sociale medier, opdateret 19-12-2024</a> (bøder 17-05-2023 og 21-02-2025).</p>
+</div></section>
+
+<section class="sek kort"><div class="wrap">
+<p class="maerke">Til dig, hvis</p>
+<h2>Du får betaling eller produkter og vil gøre det rigtigt.</h2>
+<div class="kolonner to">
+<div>
+<h3>Det her er til dig</h3>
+<ul>
+<li>Du laver indhold på TikTok, Instagram, YouTube eller lignende.</li>
+<li>Du har fået eller venter dit første honorar eller dine første gratis produkter.</li>
+<li>Du bor i Danmark og er fyldt 18.</li>
+<li>Du har ikke et CVR-nummer, og du vil vide, om du skal have et.</li>
+</ul>
+</div>
+<div>
+<h3>Det her er ikke til dig</h3>
+<ul class="ikke">
+<li>Du har brug for personlig rådgivning om din egen skat. Tal med en revisor.</li>
+<li>Du har allerede en virksomhed med regnskabsfører og fast moms.</li>
+<li>Du bor og betaler skat i et andet land end Danmark.</li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section class="sek"><div class="wrap">
+<p class="maerke">Sådan virker det</p>
+<h2>Fire trin fra første honorar til første kvartal.</h2>
+<ol class="trin">
+<li><div><strong>Skriv det ind</strong><p>Betalinger og gratis produkter går ind i regnearket. Det tager få minutter pr. aftale.</p></div></li>
+<li><div><strong>Se tælleren</strong><p>Regnearket viser, hvor tæt du er på 50.000 kr., og hvad der er grøn, gul og rød.</p></div></li>
+<li><div><strong>Find din rubrik</strong><p>Beslutningstræet i guiden fører dig til honorar, hobby eller selvstændig.</p></div></li>
+<li><div><strong>Mærk og gem</strong><p>Tjek mærkningslisten før hvert opslag. Gem aftale, faktura og skærmbillede.</p></div></li>
+</ol>
+</div></section>
+
+<section class="sek kort"><div class="wrap">
+<p class="maerke">Et eksempel</p>
+<h2>Sådan ser et tal ud i regnearket.</h2>
+<p>Eksempel, ikke en pris og ikke et løfte. Creator A får tre produkter med en samlet butikspris på 2.400 kr. og et honorar på 1.500 kr.</p><p>Regnearket lægger tallene sammen til 3.900 kr. Det er 7,8 % af 50.000 kr., altså grøn.</p>
+<p>Pakken viser dig også, hvilken rubrik hver del skal i. Eksemplet er fiktivt og viser ikke, hvad du skal betale i skat.</p>
+</div></section>
+
+<section class="sek"><div class="wrap">
+<p class="maerke">Pris</p>
+<h2>399 kr. for hele pakken.</h2>
+<p class="pris">399 kr.<small>Inklusive moms. Engangsbetaling. Pris under test, kan ændre sig, før salget åbner.</small></p>
+<p>Salget er ikke åbnet endnu. En jurist skal først læse vilkårene, og betalingen skal sættes op. Skriv dig på ventelisten, så får du besked.</p>
+<div class="knaprk"><a class="knap" href="produkt.html#venteliste">Skriv mig på ventelisten</a><a class="knap lys" href="produkt.html">Læs om pakken</a></div>
+</div></section>
+
+<section class="sek kort"><div class="wrap">
+<p class="maerke">Hvem jeg er</p>
+<h2>En elev, der har læst reglerne.</h2>
+<p>Jeg hedder Wilhelm og går på handelsgymnasiet i København.</p><p>Jeg har samlet reglerne fra skat.dk, Forbrugerombudsmanden og lovteksten i den rækkefølge, man skal bruge dem. Jeg er ikke revisor eller jurist.</p>
+<div class="knaprk"><a class="knap lys" href="om-mig.html">Læs hele historien</a></div>
+</div></section>
+
+<section class="sek"><div class="wrap">
+<h2>Start med den gratis tjekliste.</h2>
+<p>Tolv spørgsmål, du kan svare på, før du udgiver et opslag med en virksomhed i. Den tager under fem minutter.</p>
+<div class="knaprk"><a class="knap" href="gratis-tjekliste.html">Få tjeklisten</a></div>
+</div></section>
+
+</main>
+<footer class="bund"><div class="wrap">
+<div class="gitter">
+<div>
+<h2>Creatorkassen</h2>
+<p>Reglerne, i den rækkefølge du skal bruge dem.</p>
+<p class="liden">Generel vejledning, ikke individuel rådgivning. Ikke godkendt af Skattestyrelsen eller nogen anden myndighed. Salg kun til personer over 18 år.</p>
+<p class="liden">Sælger: [navn og adresse udfyldes]. CVR: [udfyldes, hvis registreret]. E-mail: [e-mailadresse udfyldes].</p>
+</div>
+<div>
+<h2>Sider</h2>
+<ul>
+<li><a href="produkt.html">Produkt og pris</a></li>
+<li><a href="gratis-tjekliste.html">Gratis tjekliste</a></li>
+<li><a href="om-mig.html">Om mig</a></li>
+<li><a href="kontakt.html">Kontakt</a></li>
+</ul>
+</div>
+<div>
+<h2>Vilkår</h2>
+<ul>
+<li><a href="handelsbetingelser.html">Handelsbetingelser</a></li>
+<li><a href="privatlivspolitik.html">Privatlivspolitik</a></li>
+<li><a href="cookiepolitik.html">Cookiepolitik</a></li>
+<li><button type="button" class="link" id="cookie-igen">Cookievalg</button></li>
+</ul>
+<a class="fortryd" href="fortryd-aftale.html">Fortryd aftale</a>
+</div>
+</div></div></footer>
+<div class="cookie" id="cookie" role="dialog" aria-labelledby="cookie-h" aria-modal="false">
+<p id="cookie-h"><strong>Cookies.</strong> Siden bruger ingen cookies til statistik eller markedsføring. Den husker kun dit valg her. Du kan bruge hele siden, uanset hvad du vælger.</p>
+<div class="knaprk"><button type="button" class="knap" id="cookie-ok">Kun nødvendige</button><button type="button" class="knap lys" id="cookie-afvis">Afvis valgfrie</button><a class="knap lys" href="cookiepolitik.html">Læs mere</a></div>
+</div>
+<script src="js/main.js" defer></script>
+</body>
+</html>

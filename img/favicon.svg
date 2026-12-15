@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Creatorkassen</title>
+  <path d="M10 4H54V58L48.5 53.5L43 58L37.5 53.5L32 58L26.5 53.5L21 58L15.5 53.5L10 58Z" fill="#1E6B4B"/>
+  <rect x="17" y="16" width="30" height="6" rx="3" fill="#F5F0E6"/>
+  <rect x="17" y="28" width="20" height="6" rx="3" fill="#F5F0E6"/>
+  <rect x="17" y="40" width="11" height="6" rx="3" fill="#E3A21A"/>
+</svg>

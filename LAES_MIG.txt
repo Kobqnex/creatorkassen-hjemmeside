@@ -1,0 +1,11 @@
+Creatorkassen, privat forhåndsvisning (13-12-2026)
+
+Enkelt: dobbeltklik på index.html. Siden åbner i din browser. Intet sendes nogen steder.
+
+Som lokal server (anbefalet, så cookievalg og links virker som på nettet):
+  Mac: åbn Terminal i denne mappe og skriv: python3 -m http.server 8080
+  Windows: åbn Kommandoprompt i denne mappe og skriv: py -m http.server 8080
+Åbn derefter i Comet: http://localhost:8080
+
+Stop serveren med Ctrl og C.
+Siden er ikke publiceret. Formularer gemmer og sender intet.

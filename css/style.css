@@ -1,0 +1,176 @@
+@font-face{font-family:"Bricolage Grotesque";src:url(../fonts/bricolage-latin.woff2) format("woff2");font-weight:500 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Bricolage Grotesque";src:url(../fonts/bricolage-latin-ext.woff2) format("woff2");font-weight:500 800;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Source Sans 3";src:url(../fonts/sourcesans3-latin.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+
+:root{
+  --papir:#F5F0E6; --blaek:#1C1B1A; --groen:#1E6B4B; --gul:#E3A21A; --mursten:#A63D2A;
+  --kort:#FCFAF4; --linje:rgba(28,27,26,.18); --daempet:#4A4843;
+  --groen-moerk:#154d37;
+  --disp:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --maxw:1120px; --rad:6px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--papir);color:var(--blaek);font-family:var(--body);font-size:18px;line-height:1.6;overflow-x:hidden}
+img,svg{max-width:100%;height:auto}
+a{color:var(--groen);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--groen-moerk);text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--blaek);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:-999px;top:0;background:var(--blaek);color:var(--papir);padding:.75rem 1rem;z-index:100}
+.skip:focus{left:0}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--disp);font-weight:700;line-height:1.1;letter-spacing:-.015em;margin:0 0 .6em;text-wrap:balance}
+h1{font-size:clamp(2.1rem,6.2vw,3.7rem)}
+h2{font-size:clamp(1.6rem,4vw,2.3rem)}
+h3{font-size:1.3rem;line-height:1.2}
+p{margin:0 0 1em;max-width:62ch}
+ul,ol{padding-left:1.3rem;margin:0 0 1em}
+li{margin-bottom:.35em;max-width:62ch}
+small,.liden{font-size:.9rem;color:var(--daempet)}
+.maerke{display:inline-block;font-family:var(--disp);font-weight:600;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;color:var(--groen);margin-bottom:.9rem}
+
+/* preview-bånd */
+.preview{background:var(--blaek);color:var(--papir);font-size:.9rem;padding:.5rem 0}
+.preview .wrap{display:flex;gap:.5rem 1rem;flex-wrap:wrap;align-items:center}
+.preview strong{color:var(--gul)}
+
+/* hoved */
+.hoved{border-bottom:1px solid var(--linje);background:var(--papir)}
+.hoved .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1.5rem;padding-top:.8rem;padding-bottom:.8rem}
+.logo{display:inline-flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--blaek);font-family:var(--disp);font-weight:700;font-size:1.45rem;min-height:44px}
+.logo svg{width:34px;height:auto;flex:none}
+.nav ul{display:flex;flex-wrap:wrap;gap:.1rem .25rem;list-style:none;margin:0;padding:0}
+.nav li{margin:0;max-width:none}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 .75rem;text-decoration:none;color:var(--blaek);font-weight:600;border-bottom:3px solid transparent}
+.nav a:hover{border-bottom-color:var(--gul)}
+.nav a[aria-current="page"]{border-bottom-color:var(--groen);color:var(--groen)}
+
+/* knapper */
+.knap{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.6rem 1.35rem;border-radius:var(--rad);background:var(--groen);color:#fff;font-family:var(--body);font-weight:700;font-size:1.05rem;text-decoration:none;border:2px solid var(--groen);cursor:pointer;line-height:1.2;text-align:center}
+.knap:hover{background:var(--groen-moerk);border-color:var(--groen-moerk);color:#fff}
+.knap.lys{background:transparent;color:var(--blaek);border-color:var(--blaek)}
+.knap.lys:hover{background:var(--blaek);color:var(--papir)}
+.knap[disabled],.knap[aria-disabled="true"]{background:#d9d3c5;border-color:#d9d3c5;color:#4A4843;cursor:not-allowed}
+.knaprk{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+
+/* hero */
+.hero{padding:3rem 0 3.5rem}
+.hero .gitter{display:grid;gap:2.5rem;grid-template-columns:1fr;align-items:start}
+@media(min-width:900px){.hero .gitter{grid-template-columns:1.15fr .85fr;gap:3.5rem}}
+.hero p.indled{font-size:1.25rem;max-width:34em}
+.tagline{font-family:var(--disp);font-weight:600;color:var(--groen)}
+
+/* kvittering (moms-tæller) */
+.kvit{position:relative;background:var(--kort);border:1px solid var(--linje);border-radius:var(--rad) var(--rad) 0 0;padding:1.4rem 1.4rem 1.6rem;margin-bottom:14px;box-shadow:0 1px 0 rgba(28,27,26,.04)}
+.kvit::after{content:"";position:absolute;left:-1px;right:-1px;bottom:-12px;height:12px;background:
+ linear-gradient(135deg,var(--kort) 50%,transparent 50%) 0 0/16px 12px repeat-x,
+ linear-gradient(225deg,var(--kort) 50%,transparent 50%) 0 0/16px 12px repeat-x;filter:drop-shadow(0 1px 0 var(--linje))}
+.kvit h2{font-size:1.5rem;margin-bottom:.3rem}
+.kvit label{display:block;font-weight:600;margin:1rem 0 .25rem}
+.felt{width:100%;min-height:48px;padding:.55rem .8rem;font:inherit;font-size:1.05rem;color:var(--blaek);background:#fff;border:2px solid #7a766c;border-radius:var(--rad)}
+textarea.felt{min-height:140px;resize:vertical}
+.felt:focus{border-color:var(--blaek);outline:3px solid var(--gul);outline-offset:0}
+.hjaelp{font-size:.92rem;color:var(--daempet);margin:.25rem 0 0}
+.maaler{margin-top:1.2rem}
+.skinne{position:relative;height:22px;background:#e6dfcf;border-radius:3px;overflow:hidden;border:1px solid var(--linje)}
+.fyld{height:100%;width:0;background:var(--groen);transition:width .3s ease}
+.fyld.gul{background:var(--gul)} .fyld.roed{background:var(--mursten)}
+.maaler .mrk{position:absolute;top:0;bottom:0;width:2px;background:var(--blaek);opacity:.55}
+.skala{position:relative;height:1.4rem;font-size:.85rem;color:var(--daempet);margin-top:.3rem}.skala span{position:absolute;top:0;white-space:nowrap}
+.resultat{font-family:var(--disp);font-weight:700;font-size:2.1rem;line-height:1.1;margin:.9rem 0 .2rem}
+.status{font-weight:600;margin:0 0 .4rem}
+.status.roed{color:var(--mursten)}
+.kvit .note{font-size:.88rem;color:var(--daempet);margin:.8rem 0 0}
+@media(prefers-reduced-motion:reduce){.fyld{transition:none}html{scroll-behavior:auto}}
+
+/* sektioner */
+.sek{padding:3.25rem 0;border-top:1px solid var(--linje)}
+.sek.moerk{background:var(--blaek);color:var(--papir);border-top:0}
+.sek.moerk a{color:var(--gul)}
+.sek.moerk .maerke{color:var(--gul)}
+.sek.kort{background:var(--kort)}
+.sek h2{max-width:20ch}
+.sek.bred h2{max-width:28ch}
+.kolonner{display:grid;gap:1.5rem;grid-template-columns:1fr}
+@media(min-width:760px){.kolonner.to{grid-template-columns:1fr 1fr;gap:2.5rem}.kolonner.tre{grid-template-columns:repeat(3,1fr)}}
+.tal{font-family:var(--disp);font-weight:800;font-size:clamp(2.6rem,7vw,4rem);line-height:1;color:var(--mursten);display:block;margin-bottom:.3rem}
+.sek.moerk .tal{color:var(--gul)}
+.trin{counter-reset:t;list-style:none;padding:0;margin:0;display:grid;gap:0}
+.trin li{counter-increment:t;display:grid;grid-template-columns:3.2rem 1fr;gap:.5rem;padding:1.05rem 0;border-bottom:1px dotted var(--blaek);max-width:none;margin:0}
+.trin li::before{content:counter(t);font-family:var(--disp);font-weight:800;font-size:2rem;line-height:1;color:var(--groen)}
+.trin strong{display:block;font-family:var(--disp);font-size:1.15rem}
+.trin p{margin:.15rem 0 0}
+.filliste{list-style:none;padding:0;margin:0}
+.filliste li{display:grid;gap:.1rem .9rem;grid-template-columns:1fr;padding:.85rem 0;border-bottom:1px dotted var(--blaek);margin:0;max-width:none}
+@media(min-width:700px){.filliste li{grid-template-columns:15rem 1fr}}
+.filliste b{font-family:var(--disp);font-size:1.05rem}
+.filliste code{font-size:.85rem;color:var(--daempet);word-break:break-all}
+.ikke li{list-style:none;padding-left:1.7rem;position:relative}
+.ikke li::before{content:"";position:absolute;left:0;top:.62em;width:.9rem;height:2px;background:var(--mursten)}
+.kasse{background:var(--kort);border:1px solid var(--linje);border-left:6px solid var(--gul);padding:1rem 1.2rem;border-radius:var(--rad);margin:1.2rem 0}
+.kasse p:last-child{margin-bottom:0}
+.kasse.roed{border-left-color:var(--mursten)}
+.kasse.groen{border-left-color:var(--groen)}
+.pris{font-family:var(--disp);font-weight:800;font-size:clamp(3rem,9vw,4.6rem);line-height:1;margin:.3rem 0}
+.pris small{font-family:var(--body);font-weight:400;font-size:1rem;display:block;margin-top:.4rem}
+.figur{margin:0;max-width:430px}
+.figur img{border:1px solid var(--linje);border-radius:var(--rad);display:block;background:#fff}
+.figur figcaption{font-size:.9rem;color:var(--daempet);margin-top:.4rem}
+.kilde{font-size:.88rem;color:var(--daempet);margin-top:.6rem;max-width:70ch}
+.sek.moerk .kilde{color:#cfc9bb}
+table{border-collapse:collapse;width:100%;font-size:.98rem;background:var(--kort)}
+th,td{border:1px solid var(--linje);padding:.55rem .7rem;text-align:left;vertical-align:top}
+th{background:#ece5d3;font-family:var(--disp)}
+.tabel-wrap{overflow-x:auto;margin:1rem 0 1.5rem;-webkit-overflow-scrolling:touch}
+.tabel-wrap table{min-width:640px}
+
+/* formular */
+.form{max-width:520px}
+.form .raekke{margin-bottom:1rem}
+.form label.l{display:block;font-weight:600;margin-bottom:.25rem}
+.afkryds{display:grid;grid-template-columns:28px 1fr;gap:.7rem;align-items:start;margin:1rem 0;padding:.4rem 0}
+.afkryds input{width:24px;height:24px;margin:.2rem 0 0;accent-color:var(--groen)}
+.afkryds label{font-size:1rem;line-height:1.45}
+.fejl{color:var(--mursten);font-weight:600;font-size:.95rem;margin:.3rem 0 0;min-height:1.2em}
+.svar{display:none;background:var(--kort);border:1px solid var(--linje);border-left:6px solid var(--groen);padding:1rem 1.2rem;border-radius:var(--rad);margin-top:1rem;max-width:520px}
+.svar.vis{display:block}
+.svar p:last-child{margin-bottom:0}
+
+/* bund */
+.bund{background:var(--blaek);color:var(--papir);padding:2.5rem 0 2rem;margin-top:0;font-size:.98rem}
+.bund a{color:var(--papir)}
+.bund a:hover{color:var(--gul)}
+.bund .gitter{display:grid;gap:1.5rem;grid-template-columns:1fr}
+@media(min-width:760px){.bund .gitter{grid-template-columns:1.3fr 1fr 1fr}}
+.bund h2{font-size:1rem;font-family:var(--disp);letter-spacing:.06em;text-transform:uppercase;color:var(--gul);margin-bottom:.5rem;max-width:none}
+.bund ul{list-style:none;padding:0;margin:0}
+.bund li{margin:0}
+.bund li a{display:inline-flex;align-items:center;min-height:44px}
+.bund .liden{color:#cfc9bb}
+.bund button.link{background:none;border:0;color:var(--papir);font:inherit;text-decoration:underline;cursor:pointer;min-height:44px;padding:0}
+.bund button.link:hover{color:var(--gul)}
+.fortryd{display:inline-flex;margin-top:.5rem;min-height:44px;align-items:center;padding:0 1rem;border:2px solid var(--gul);border-radius:var(--rad);color:var(--gul)!important;font-weight:700;text-decoration:none}
+.fortryd:hover{background:var(--gul);color:var(--blaek)!important}
+
+/* cookiebanner */
+.cookie{position:fixed;left:.75rem;right:.75rem;bottom:.75rem;max-width:560px;background:var(--kort);color:var(--blaek);border:2px solid var(--blaek);border-radius:var(--rad);padding:1rem 1.1rem;z-index:50;box-shadow:0 6px 24px rgba(28,27,26,.25);display:none}
+.cookie.vis{display:block}
+.cookie p{margin:0 0 .7rem;font-size:.98rem;max-width:none}
+.cookie .knaprk{margin-top:.3rem}
+.cookie .knap{min-height:44px;padding:.4rem 1rem;font-size:1rem}
+@media(min-width:900px){.cookie{left:1.25rem;right:auto;bottom:1.25rem}}
+
+/* prosa (juridiske sider) */
+.prosa{padding:2.5rem 0 3rem}
+.prosa h1{font-size:clamp(2rem,5vw,2.9rem)}
+.prosa h2{font-size:1.5rem;margin-top:2rem;max-width:none}
+.prosa p,.prosa li{max-width:68ch}
+.prosa code{word-break:break-word}
+.prosa a{word-break:break-word}
+.udkast{background:#f3e3b8;border:1px solid #c79a2a;border-radius:var(--rad);padding:.7rem 1rem;margin:1rem 0 1.5rem;font-weight:600;max-width:68ch}
+.sidetop{padding:2.5rem 0 1rem}
+.sidetop p.indled{font-size:1.2rem}
+@media print{.preview,.cookie,.nav,.bund{display:none}}
+
+@media(max-width:600px){.nav a{padding:0 .55rem;font-size:1rem}.hoved .wrap{gap:0}.preview{font-size:.85rem}.preview .wrap{display:block}}
